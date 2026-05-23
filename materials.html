@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="صفحة المواد الدراسية - منصة تعليمية" />
+    <title>المواد الدراسية</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">تخطي إلى المحتوى</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="العودة للصفحة الرئيسية">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">EduPlatform</span>
+        </a>
+
+        <div class="brand-spacer" aria-hidden="true"></div>
+
+        <nav class="nav" aria-label="التنقل الرئيسي">
+          <ul class="nav-list" role="list">
+            <li><a class="nav-link" href="index.html#courses">الدورات</a></li>
+            <li><a class="nav-link" href="materials.html">المواد الدراسية</a></li>
+            <li><a class="nav-link" href="index.html#about">عن المنصة</a></li>
+            <li><a class="nav-link" href="index.html#features">المميزات</a></li>
+            <li><a class="nav-link" href="index.html#contact">تواصل معنا</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-cta">
+          <a class="btn btn-ghost" href="index.html#courses">استعرض الدورات</a>
+          <button class="burger" type="button" aria-label="فتح القائمة" aria-expanded="false" data-burger>
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer" data-drawer>
+        <div class="container mobile-drawer-inner">
+          <div class="mobile-title">التنقل</div>
+          <ul class="mobile-nav" role="list">
+            <li><a class="nav-link" href="index.html#courses">الدورات</a></li>
+            <li><a class="nav-link" href="materials.html">المواد الدراسية</a></li>
+            <li><a class="nav-link" href="index.html#about">عن المنصة</a></li>
+            <li><a class="nav-link" href="index.html#features">المميزات</a></li>
+            <li><a class="nav-link" href="index.html#contact">تواصل معنا</a></li>
+          </ul>
+          <div class="mobile-actions">
+            <a class="btn btn-primary" href="index.html#courses">ابدأ الآن</a>
+            <button class="btn btn-ghost" type="button" data-close>إغلاق</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section" id="materials">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">المواد الدراسية</h2>
+              <p class="section-subtitle">تصفح المواد والموضوعات التعليمية المتاحة كبطاقات مستقلة.</p>
+            </div>
+
+            <form class="course-search" action="#" method="get" aria-label="بحث عن مادة">
+              <label class="sr-only" for="m">ابحث</label>
+              <input id="m" name="m" type="search" placeholder="ابحث عن مادة (مثال: كيمياء)" />
+              <button type="submit" class="btn btn-primary">بحث</button>
+            </form>
+          </div>
+
+          <div class="course-grid" role="list">
+            <article class="course-card" role="listitem">
+              <div class="course-badge">مبتدئ</div>
+              <div class="course-icon" aria-hidden="true">📘</div>
+              <h3 class="course-title">رياضيات - تمارين تدريبية</h3>
+              <p class="course-desc">مجموعة تمارين مع حلول مبسطة ومراجعة سريعة.</p>
+              <div class="course-meta">
+                <span>المدة: 2 أسبوع</span>
+                <span>مستوى: مبتدئ</span>
+              </div>
+              <a class="btn btn-ghost btn-sm" href="#">اطلب التفاصيل</a>
+            </article>
+
+            <article class="course-card" role="listitem">
+              <div class="course-badge course-badge-2">متوسط</div>
+              <div class="course-icon" aria-hidden="true">📗</div>
+              <h3 class="course-title">لغة عربية - ملخصات النحو</h3>
+              <p class="course-desc">ملخصات مرتبة مع أمثلة متنوعة لتحسين الفهم والكتابة.</p>
+              <div class="course-meta">
+                <span>المدة: 3 أسبوع</span>
+                <span>مستوى: متوسط</span>
+              </div>
+              <a class="btn btn-ghost btn-sm" href="#">اطلب التفاصيل</a>
+            </article>
+
+            <article class="course-card" role="listitem">
+              <div class="course-badge course-badge-3">متقدم</div>
+              <div class="course-icon" aria-hidden="true">📙</div>
+              <h3 class="course-title">علوم - أوراق عمل تفاعلية</h3>
+              <p class="course-desc">أنشطة عملية وأسئلة فهم عميق بأسلوب مبسط.</p>
+              <div class="course-meta">
+                <span>المدة: 4 أسبوع</span>
+                <span>مستوى: متقدم</span>
+              </div>
+              <a class="btn btn-ghost btn-sm" href="#">اطلب التفاصيل</a>
+            </article>
+
+            <article class="course-card" role="listitem">
+              <div class="course-badge">مبتدئ</div>
+              <div class="course-icon" aria-hidden="true">📒</div>
+              <h3 class="course-title">برمجة - أساسيات مفاهيم</h3>
+              <p class="course-desc">مفاهيم أساسية مع أمثلة صغيرة لتطبيق سريع.</p>
+              <div class="course-meta">
+                <span>المدة: 2 أسبوع</span>
+                <span>مستوى: مبتدئ</span>
+              </div>
+              <a class="btn btn-ghost btn-sm" href="#">اطلب التفاصيل</a>
+            </article>
+
+            <article class="course-card" role="listitem">
+              <div class="course-badge course-badge-2">متوسط</div>
+              <div class="course-icon" aria-hidden="true">📝</div>
+              <h3 class="course-title">بيانات وتحليل - كتيب مراجعة</h3>
+              <p class="course-desc">ملخصات وأمثلة عملية على الرسوم وتحليل النتائج.</p>
+              <div class="course-meta">
+                <span>المدة: 3 أسبوع</span>
+                <span>مستوى: متوسط</span>
+              </div>
+              <a class="btn btn-ghost btn-sm" href="#">اطلب التفاصيل</a>
+            </article>
+
+            <article class="course-card" role="listitem">
+              <div class="course-badge course-badge-3">متقدم</div>
+              <div class="course-icon" aria-hidden="true">🧩</div>
+              <h3 class="course-title">خوارزميات - مشاكل تطبيقية</h3>
+              <p class="course-desc">سلسلة مسائل تساعدك على التفكير وحل مشاكل واقعية.</p>
+              <div class="course-meta">
+                <span>المدة: 4 أسبوع</span>
+                <span>مستوى: متقدم</span>
+              </div>
+              <a class="btn btn-ghost btn-sm" href="#">اطلب التفاصيل</a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-mark sm" aria-hidden="true"></span>
+          <span>EduPlatform</span>
+        </div>
+        <div class="footer-links" aria-label="روابط سريعة">
+          <a href="index.html#courses">الدورات</a>
+          <a href="materials.html">المواد الدراسية</a>
+          <a href="index.html#about">عن المنصة</a>
+          <a href="index.html#features">المميزات</a>
+          <a href="index.html#contact">تواصل</a>
+        </div>
+        <div class="footer-copy">© <span id="year"></span> جميع الحقوق محفوظة</div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile drawer
+      const burger = document.querySelector('[data-burger]');
+      const drawer = document.querySelector('[data-drawer]');
+      const closeBtn = document.querySelector('[data-close]');
+
+      function openDrawer() {
+        drawer.classList.add('open');
+        burger.setAttribute('aria-expanded', 'true');
+      }
+
+      function closeDrawer() {
+        drawer.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+      }
+
+      if (burger && drawer) {
+        burger.addEventListener('click', () => {
+          const isOpen = drawer.classList.contains('open');
+          if (isOpen) closeDrawer();
+          else openDrawer();
+        });
+      }
+
+      if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeDrawer();
+      });
+
+      // Close drawer on outside click
+      if (drawer) {
+        drawer.addEventListener('click', (e) => {
+          if (e.target === drawer) closeDrawer();
+        });
+      }
+
+      // Footer year
+      const year = document.getElementById('year');
+      if (year) year.textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+

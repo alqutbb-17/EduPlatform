@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="مميزات التصميم - منصة تعليمية" />
+    <title>المميزات</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">تخطي إلى المحتوى</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="العودة للصفحة الرئيسية">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">EduPlatform</span>
+        </a>
+
+        <div class="brand-spacer" aria-hidden="true"></div>
+
+        <nav class="nav" aria-label="التنقل الرئيسي">
+          <ul class="nav-list" role="list">
+            <li><a class="nav-link" href="courses.html">الدورات</a></li>
+            <li><a class="nav-link" href="materials.html">المواد الدراسية</a></li>
+            <li><a class="nav-link" href="about.html">عن المنصة</a></li>
+            <li><a class="nav-link" href="features.html">المميزات</a></li>
+            <li><a class="nav-link" href="contact.html">تواصل معنا</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-cta">
+          <a class="btn btn-ghost" href="courses.html">استعرض الدورات</a>
+          <button class="burger" type="button" aria-label="فتح القائمة" aria-expanded="false" data-burger>
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer" data-drawer>
+        <div class="container mobile-drawer-inner">
+          <div class="mobile-title">التنقل</div>
+          <ul class="mobile-nav" role="list">
+            <li><a class="nav-link" href="courses.html">الدورات</a></li>
+            <li><a class="nav-link" href="materials.html">المواد الدراسية</a></li>
+            <li><a class="nav-link" href="about.html">عن المنصة</a></li>
+            <li><a class="nav-link" href="features.html">المميزات</a></li>
+            <li><a class="nav-link" href="contact.html">تواصل معنا</a></li>
+          </ul>
+          <div class="mobile-actions">
+            <a class="btn btn-primary" href="courses.html">ابدأ الآن</a>
+            <button class="btn btn-ghost" type="button" data-close>إغلاق</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">مميزات التصميم</h2>
+              <p class="section-subtitle">واجهة حديثة قابلة للاستخدام ومصممة لتناسب جميع الأجهزة والمتصفحات.</p>
+            </div>
+          </div>
+
+          <div class="feature-grid" role="list">
+            <div class="feature" role="listitem">
+              <div class="feature-icon" aria-hidden="true">🧭</div>
+              <h3 class="feature-title">تنقل واضح</h3>
+              <p class="feature-desc">قائمة تنقل في الأعلى مع نسخة متجاوبة (Burger) على الجوال.</p>
+            </div>
+            <div class="feature" role="listitem">
+              <div class="feature-icon" aria-hidden="true">📱</div>
+              <h3 class="feature-title">متجاوب بالكامل</h3>
+              <p class="feature-desc">Grid وFlex + نقاط توقف لضمان توازن العناصر ووضوح النصوص.</p>
+            </div>
+            <div class="feature" role="listitem">
+              <div class="feature-icon" aria-hidden="true">♿</div>
+              <h3 class="feature-title">إتاحة محسّنة</h3>
+              <p class="feature-desc">تخطي إلى المحتوى، عناوين منطقية، وتجهيز للقراءة عبر Screen readers.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-mark sm" aria-hidden="true"></span>
+          <span>EduPlatform</span>
+        </div>
+        <div class="footer-links" aria-label="روابط سريعة">
+          <a href="courses.html">الدورات</a>
+          <a href="materials.html">المواد الدراسية</a>
+          <a href="about.html">عن المنصة</a>
+          <a href="features.html">المميزات</a>
+          <a href="contact.html">تواصل</a>
+        </div>
+        <div class="footer-copy">© <span id="year"></span> جميع الحقوق محفوظة</div>
+      </div>
+    </footer>
+
+    <script>
+      const burger = document.querySelector('[data-burger]');
+      const drawer = document.querySelector('[data-drawer]');
+      const closeBtn = document.querySelector('[data-close]');
+
+      function openDrawer() {
+        drawer.classList.add('open');
+        burger.setAttribute('aria-expanded', 'true');
+      }
+
+      function closeDrawer() {
+        drawer.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+      }
+
+      if (burger && drawer) {
+        burger.addEventListener('click', () => {
+          const isOpen = drawer.classList.contains('open');
+          if (isOpen) closeDrawer();
+          else openDrawer();
+        });
+      }
+
+      if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeDrawer();
+      });
+
+      if (drawer) {
+        drawer.addEventListener('click', (e) => {
+          if (e.target === drawer) closeDrawer();
+        });
+      }
+
+      const year = document.getElementById('year');
+      if (year) year.textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="صفحة تواصل معنا - منصة تعليمية" />
+    <title>تواصل معنا</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">تخطي إلى المحتوى</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="العودة للصفحة الرئيسية">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">EduPlatform</span>
+        </a>
+
+        <div class="brand-spacer" aria-hidden="true"></div>
+
+        <nav class="nav" aria-label="التنقل الرئيسي">
+          <ul class="nav-list" role="list">
+            <li><a class="nav-link" href="courses.html">الدورات</a></li>
+            <li><a class="nav-link" href="materials.html">المواد الدراسية</a></li>
+            <li><a class="nav-link" href="index.html#about">عن المنصة</a></li>
+            <li><a class="nav-link" href="index.html#features">المميزات</a></li>
+            <li><a class="nav-link" href="contact.html">تواصل معنا</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-cta">
+          <a class="btn btn-ghost" href="courses.html">استعرض الدورات</a>
+          <button class="burger" type="button" aria-label="فتح القائمة" aria-expanded="false" data-burger>
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer" data-drawer>
+        <div class="container mobile-drawer-inner">
+          <div class="mobile-title">التنقل</div>
+          <ul class="mobile-nav" role="list">
+            <li><a class="nav-link" href="courses.html">الدورات</a></li>
+            <li><a class="nav-link" href="materials.html">المواد الدراسية</a></li>
+            <li><a class="nav-link" href="index.html#about">عن المنصة</a></li>
+            <li><a class="nav-link" href="index.html#features">المميزات</a></li>
+            <li><a class="nav-link" href="contact.html">تواصل معنا</a></li>
+          </ul>
+          <div class="mobile-actions">
+            <a class="btn btn-primary" href="contact.html">ابدأ الآن</a>
+            <button class="btn btn-ghost" type="button" data-close>إغلاق</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section section-alt" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <h2 class="section-title">تواصل معنا</h2>
+            <p class="section-subtitle">اترك رسالة وسنرد عليك. (نماذج تجريبية للواجهة فقط)</p>
+
+            <div class="contact-list" role="list">
+              <div class="contact-item" role="listitem">
+                <span class="contact-icon" aria-hidden="true">📍</span>
+                <div>
+                  <div class="contact-title">الموقع</div>
+                  <div class="contact-text">عن بعد - متاح لجميع المناطق</div>
+                </div>
+              </div>
+              <div class="contact-item" role="listitem">
+                <span class="contact-icon" aria-hidden="true">🕒</span>
+                <div>
+                  <div class="contact-title">الوقت</div>
+                  <div class="contact-text">الرد خلال يوم عمل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" action="#" method="post">
+            <div class="field-row">
+              <div class="field">
+                <label for="name">الاسم</label>
+                <input id="name" name="name" type="text" placeholder="اكتب اسمك" required />
+              </div>
+              <div class="field">
+                <label for="email">البريد</label>
+                <input id="email" name="email" type="email" placeholder="name@example.com" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="topic">الموضوع</label>
+              <select id="topic" name="topic" required>
+                <option value="" selected disabled>اختر موضوعاً</option>
+                <option>الدورات</option>
+                <option>المواد الدراسية</option>
+                <option>الدعم الفني</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="msg">الرسالة</label>
+              <textarea id="msg" name="msg" rows="5" placeholder="اكتب رسالتك" required></textarea>
+            </div>
+
+            <button class="btn btn-primary" type="submit">إرسال</button>
+            <p class="form-note">بالضغط على إرسال يتم حفظ الرسالة محلياً في هذه النسخة التجريبية فقط.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-mark sm" aria-hidden="true"></span>
+          <span>EduPlatform</span>
+        </div>
+        <div class="footer-links" aria-label="روابط سريعة">
+          <a href="courses.html">الدورات</a>
+          <a href="materials.html">المواد الدراسية</a>
+          <a href="index.html#about">عن المنصة</a>
+          <a href="index.html#features">المميزات</a>
+          <a href="contact.html">تواصل</a>
+        </div>
+        <div class="footer-copy">© <span id="year"></span> جميع الحقوق محفوظة</div>
+      </div>
+    </footer>
+
+    <script>
+      const burger = document.querySelector('[data-burger]');
+      const drawer = document.querySelector('[data-drawer]');
+      const closeBtn = document.querySelector('[data-close]');
+
+      function openDrawer() {
+        drawer.classList.add('open');
+        burger.setAttribute('aria-expanded', 'true');
+      }
+
+      function closeDrawer() {
+        drawer.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+      }
+
+      if (burger && drawer) {
+        burger.addEventListener('click', () => {
+          const isOpen = drawer.classList.contains('open');
+          if (isOpen) closeDrawer();
+          else openDrawer();
+        });
+      }
+
+      if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeDrawer();
+      });
+
+      if (drawer) {
+        drawer.addEventListener('click', (e) => {
+          if (e.target === drawer) closeDrawer();
+        });
+      }
+
+      const year = document.getElementById('year');
+      if (year) year.textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+
